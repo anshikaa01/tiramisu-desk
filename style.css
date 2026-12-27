@@ -157,6 +157,7 @@ figcaption {
     height: 185px;
     padding-top: 30px;
     overflow: hidden;
+    overflow-y: auto;
 }
 
 #top-drawer:hover {
@@ -174,3 +175,27 @@ figcaption {
 #left-drawer:hover {
     transform: translateX(-165px);
     }
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
+    padding-top: 85px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+}
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
+ 
+#right-drawer:hover {
+    transform: translateX(165px);
+} 
