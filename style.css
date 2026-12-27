@@ -134,8 +134,8 @@ figcaption {
 .song a {
     display: inline-block;
     padding: 4px 6px;
-    background: #d1d1bf9f;
-    color: #b9a482;
+    background: #2929229f;
+    color: #e4d6c1;
     text-decoration: none;
     font-weight: bold;
     font-size: 0.8rem;
@@ -156,6 +156,7 @@ figcaption {
     width: 300px;
     height: 185px;
     padding-top: 30px;
+    overflow: hidden;
 }
 
 #top-drawer:hover {
